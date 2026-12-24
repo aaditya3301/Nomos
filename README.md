@@ -9,7 +9,7 @@ Nomos is a decentralized social media platform that revolutionizes content monet
 Nomos introduces a multi-agent economic model where:
 - Creators mint custom Hedera Token Service (HTS) tokens representing access rights to premium content
 - Personal AI agents autonomously negotiate content access and pricing on behalf of users and creators
-- All value transfers and asset ownership are secured and verified on Hedera Testnet
+- The prototype targets Hedera Testnet for value transfer and asset ownership; verification and authorization still require testing
 - Dynamic pricing enables creators to adjust token prices in real-time based on demand
 
 ### Problem Statement
@@ -21,6 +21,10 @@ Traditional content monetization platforms suffer from:
 - No direct creator-to-consumer value exchange
 
 Nomos solves these issues by combining Hedera's low-cost, high-speed distributed ledger technology with intelligent agent negotiation to create a truly decentralized creator economy.
+
+## Prototype status
+
+This repository is an experimental testnet application. Wallet-address claims are not authenticated ownership proofs, and off-chain records, agent endpoints, and settlement verification require a separate security review. Do not use real funds, production credentials or private keys in an unreviewed deployment.
 
 ## Architecture
 
